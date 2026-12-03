@@ -1,0 +1,1507 @@
+{
+  "dataset": "dbpedia-entity",
+  "metrica_principal": "ndcg_cut_10",
+  "hipotese_principal": {
+    "metrica": "ndcg_cut_10",
+    "descricao": "Unica hipotese confirmatoria: H0 = nao ha diferenca na media de ndcg_cut_10 entre cada par de modelos (teste pareado bilateral, Holm-Bonferroni sobre os pares)."
+  },
+  "metricas_exploratorias": [
+    "recall_10",
+    "recall_100",
+    "mrr_10",
+    "map_cut_10"
+  ],
+  "metricas_testadas": [
+    "ndcg_cut_10",
+    "recall_10",
+    "recall_100",
+    "mrr_10",
+    "map_cut_10"
+  ],
+  "bootstrap_resamples": 10000,
+  "permutacao_resamples": 10000,
+  "testes": [
+    "bootstrap pareado (IC95 e p)",
+    "permutacao pareada com inversao de sinais (p)",
+    "tamanho de efeito d_z de Cohen para dados pareados"
+  ],
+  "correcao_multiplos_testes": "Holm-Bonferroni por teste e por metrica (familia = pares de modelos); so a metrica principal e confirmatoria, as demais sao exploratorias (sem correcao entre metricas)",
+  "convencoes": {
+    "desvio_padrao": "amostral (ddof=1)",
+    "d_z": "media das diferencas / desvio padrao amostral (ddof=1) das diferencas"
+  },
+  "resultados_por_metrica": {
+    "ndcg_cut_10": {
+      "papel": "principal",
+      "modelos": [
+        "BM25",
+        "ColBERT",
+        "Contriever-MSMARCO",
+        "SBERT-MSMARCO",
+        "TF-IDF"
+      ],
+      "n_queries": 400,
+      "ranking": [
+        {
+          "posicao": 1,
+          "modelo": "ColBERT",
+          "media": 0.457626,
+          "superior_a_com_ic95_excluindo_zero": [
+            "BM25",
+            "Contriever-MSMARCO",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "BM25",
+            "Contriever-MSMARCO",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "BM25",
+            "Contriever-MSMARCO",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 2,
+          "modelo": "Contriever-MSMARCO",
+          "media": 0.412934,
+          "superior_a_com_ic95_excluindo_zero": [
+            "BM25",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "BM25",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "BM25",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 3,
+          "modelo": "SBERT-MSMARCO",
+          "media": 0.384286,
+          "superior_a_com_ic95_excluindo_zero": [
+            "BM25",
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "BM25",
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "BM25",
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 4,
+          "modelo": "BM25",
+          "media": 0.320036,
+          "superior_a_com_ic95_excluindo_zero": [
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 5,
+          "modelo": "TF-IDF",
+          "media": 0.18749,
+          "superior_a_com_ic95_excluindo_zero": [],
+          "superior_a_com_holm_0_05": [],
+          "superior_a_com_permutacao_holm_0_05": []
+        }
+      ],
+      "comparacoes": [
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "ColBERT",
+          "diferenca_media_a_menos_b": -0.13759,
+          "ic95_inferior": -0.160577,
+          "ic95_superior": -0.114854,
+          "tamanho_efeito_dz": -0.589646,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 88,
+          "empates": 45,
+          "derrotas_a": 267,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "Contriever-MSMARCO",
+          "diferenca_media_a_menos_b": -0.092898,
+          "ic95_inferior": -0.113769,
+          "ic95_superior": -0.072444,
+          "tamanho_efeito_dz": -0.431387,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 112,
+          "empates": 51,
+          "derrotas_a": 237,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "SBERT-MSMARCO",
+          "diferenca_media_a_menos_b": -0.06425,
+          "ic95_inferior": -0.085973,
+          "ic95_superior": -0.042406,
+          "tamanho_efeito_dz": -0.285862,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 135,
+          "empates": 50,
+          "derrotas_a": 215,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.132546,
+          "ic95_inferior": 0.11503,
+          "ic95_superior": 0.151079,
+          "tamanho_efeito_dz": 0.718307,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 268,
+          "empates": 84,
+          "derrotas_a": 48,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "ColBERT",
+          "modelo_b": "Contriever-MSMARCO",
+          "diferenca_media_a_menos_b": 0.044692,
+          "ic95_inferior": 0.028182,
+          "ic95_superior": 0.061535,
+          "tamanho_efeito_dz": 0.262697,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 208,
+          "empates": 61,
+          "derrotas_a": 131,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "ColBERT",
+          "modelo_b": "SBERT-MSMARCO",
+          "diferenca_media_a_menos_b": 0.07334,
+          "ic95_inferior": 0.056565,
+          "ic95_superior": 0.091024,
+          "tamanho_efeito_dz": 0.415085,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 228,
+          "empates": 64,
+          "derrotas_a": 108,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "ColBERT",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.270136,
+          "ic95_inferior": 0.244988,
+          "ic95_superior": 0.295541,
+          "tamanho_efeito_dz": 1.048007,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 330,
+          "empates": 33,
+          "derrotas_a": 37,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "Contriever-MSMARCO",
+          "modelo_b": "SBERT-MSMARCO",
+          "diferenca_media_a_menos_b": 0.028648,
+          "ic95_inferior": 0.013372,
+          "ic95_superior": 0.044409,
+          "tamanho_efeito_dz": 0.176549,
+          "p_bootstrap": 0.0007,
+          "p_permutacao": 0.0003,
+          "vitorias_a": 185,
+          "empates": 70,
+          "derrotas_a": 145,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "Contriever-MSMARCO",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.225444,
+          "ic95_inferior": 0.202001,
+          "ic95_superior": 0.248949,
+          "tamanho_efeito_dz": 0.9223,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 315,
+          "empates": 44,
+          "derrotas_a": 41,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "SBERT-MSMARCO",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.196796,
+          "ic95_inferior": 0.172428,
+          "ic95_superior": 0.221041,
+          "tamanho_efeito_dz": 0.785067,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 292,
+          "empates": 51,
+          "derrotas_a": 57,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        }
+      ]
+    },
+    "recall_10": {
+      "papel": "exploratoria",
+      "modelos": [
+        "BM25",
+        "ColBERT",
+        "Contriever-MSMARCO",
+        "SBERT-MSMARCO",
+        "TF-IDF"
+      ],
+      "n_queries": 400,
+      "ranking": [
+        {
+          "posicao": 1,
+          "modelo": "ColBERT",
+          "media": 0.272396,
+          "superior_a_com_ic95_excluindo_zero": [
+            "BM25",
+            "Contriever-MSMARCO",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "BM25",
+            "Contriever-MSMARCO",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "BM25",
+            "Contriever-MSMARCO",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 2,
+          "modelo": "Contriever-MSMARCO",
+          "media": 0.251518,
+          "superior_a_com_ic95_excluindo_zero": [
+            "BM25",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "BM25",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "BM25",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 3,
+          "modelo": "SBERT-MSMARCO",
+          "media": 0.232542,
+          "superior_a_com_ic95_excluindo_zero": [
+            "BM25",
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "BM25",
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "BM25",
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 4,
+          "modelo": "BM25",
+          "media": 0.207827,
+          "superior_a_com_ic95_excluindo_zero": [
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 5,
+          "modelo": "TF-IDF",
+          "media": 0.127271,
+          "superior_a_com_ic95_excluindo_zero": [],
+          "superior_a_com_holm_0_05": [],
+          "superior_a_com_permutacao_holm_0_05": []
+        }
+      ],
+      "comparacoes": [
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "ColBERT",
+          "diferenca_media_a_menos_b": -0.064569,
+          "ic95_inferior": -0.084116,
+          "ic95_superior": -0.045307,
+          "tamanho_efeito_dz": -0.323447,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 72,
+          "empates": 117,
+          "derrotas_a": 211,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "Contriever-MSMARCO",
+          "diferenca_media_a_menos_b": -0.043691,
+          "ic95_inferior": -0.060978,
+          "ic95_superior": -0.026987,
+          "tamanho_efeito_dz": -0.252393,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 100,
+          "empates": 115,
+          "derrotas_a": 185,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "SBERT-MSMARCO",
+          "diferenca_media_a_menos_b": -0.024715,
+          "ic95_inferior": -0.04394,
+          "ic95_superior": -0.006074,
+          "tamanho_efeito_dz": -0.127007,
+          "p_bootstrap": 0.011499,
+          "p_permutacao": 0.009899,
+          "vitorias_a": 105,
+          "empates": 135,
+          "derrotas_a": 160,
+          "p_bootstrap_holm": 0.021598,
+          "p_permutacao_holm": 0.018198,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.080556,
+          "ic95_inferior": 0.066777,
+          "ic95_superior": 0.095086,
+          "tamanho_efeito_dz": 0.556533,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 228,
+          "empates": 146,
+          "derrotas_a": 26,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "ColBERT",
+          "modelo_b": "Contriever-MSMARCO",
+          "diferenca_media_a_menos_b": 0.020878,
+          "ic95_inferior": 0.007087,
+          "ic95_superior": 0.034839,
+          "tamanho_efeito_dz": 0.146328,
+          "p_bootstrap": 0.0035,
+          "p_permutacao": 0.0025,
+          "vitorias_a": 159,
+          "empates": 167,
+          "derrotas_a": 74,
+          "p_bootstrap_holm": 0.010499,
+          "p_permutacao_holm": 0.007499,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "ColBERT",
+          "modelo_b": "SBERT-MSMARCO",
+          "diferenca_media_a_menos_b": 0.039854,
+          "ic95_inferior": 0.027016,
+          "ic95_superior": 0.053543,
+          "tamanho_efeito_dz": 0.290059,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 175,
+          "empates": 161,
+          "derrotas_a": 64,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "ColBERT",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.145125,
+          "ic95_inferior": 0.123455,
+          "ic95_superior": 0.167245,
+          "tamanho_efeito_dz": 0.649276,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 303,
+          "empates": 72,
+          "derrotas_a": 25,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "Contriever-MSMARCO",
+          "modelo_b": "SBERT-MSMARCO",
+          "diferenca_media_a_menos_b": 0.018976,
+          "ic95_inferior": 0.004603,
+          "ic95_superior": 0.033685,
+          "tamanho_efeito_dz": 0.129565,
+          "p_bootstrap": 0.010799,
+          "p_permutacao": 0.009099,
+          "vitorias_a": 132,
+          "empates": 175,
+          "derrotas_a": 93,
+          "p_bootstrap_holm": 0.021598,
+          "p_permutacao_holm": 0.018198,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "Contriever-MSMARCO",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.124247,
+          "ic95_inferior": 0.104887,
+          "ic95_superior": 0.144271,
+          "tamanho_efeito_dz": 0.616393,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 278,
+          "empates": 93,
+          "derrotas_a": 29,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "SBERT-MSMARCO",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.105271,
+          "ic95_inferior": 0.084368,
+          "ic95_superior": 0.127322,
+          "tamanho_efeito_dz": 0.475941,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 256,
+          "empates": 97,
+          "derrotas_a": 47,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        }
+      ]
+    },
+    "recall_100": {
+      "papel": "exploratoria",
+      "modelos": [
+        "BM25",
+        "ColBERT",
+        "Contriever-MSMARCO",
+        "SBERT-MSMARCO",
+        "TF-IDF"
+      ],
+      "n_queries": 400,
+      "ranking": [
+        {
+          "posicao": 1,
+          "modelo": "ColBERT",
+          "media": 0.569815,
+          "superior_a_com_ic95_excluindo_zero": [
+            "BM25",
+            "Contriever-MSMARCO",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "BM25",
+            "Contriever-MSMARCO",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "BM25",
+            "Contriever-MSMARCO",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 2,
+          "modelo": "Contriever-MSMARCO",
+          "media": 0.541217,
+          "superior_a_com_ic95_excluindo_zero": [
+            "BM25",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "BM25",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "BM25",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 3,
+          "modelo": "SBERT-MSMARCO",
+          "media": 0.465715,
+          "superior_a_com_ic95_excluindo_zero": [
+            "BM25",
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "BM25",
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "BM25",
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 4,
+          "modelo": "BM25",
+          "media": 0.434563,
+          "superior_a_com_ic95_excluindo_zero": [
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 5,
+          "modelo": "TF-IDF",
+          "media": 0.355036,
+          "superior_a_com_ic95_excluindo_zero": [],
+          "superior_a_com_holm_0_05": [],
+          "superior_a_com_permutacao_holm_0_05": []
+        }
+      ],
+      "comparacoes": [
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "ColBERT",
+          "diferenca_media_a_menos_b": -0.135252,
+          "ic95_inferior": -0.158737,
+          "ic95_superior": -0.111347,
+          "tamanho_efeito_dz": -0.559233,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 52,
+          "empates": 86,
+          "derrotas_a": 262,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "Contriever-MSMARCO",
+          "diferenca_media_a_menos_b": -0.106654,
+          "ic95_inferior": -0.131751,
+          "ic95_superior": -0.081529,
+          "tamanho_efeito_dz": -0.417973,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 90,
+          "empates": 85,
+          "derrotas_a": 225,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "SBERT-MSMARCO",
+          "diferenca_media_a_menos_b": -0.031152,
+          "ic95_inferior": -0.057647,
+          "ic95_superior": -0.004063,
+          "tamanho_efeito_dz": -0.115874,
+          "p_bootstrap": 0.022098,
+          "p_permutacao": 0.018598,
+          "vitorias_a": 136,
+          "empates": 76,
+          "derrotas_a": 188,
+          "p_bootstrap_holm": 0.022098,
+          "p_permutacao_holm": 0.018598,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.079527,
+          "ic95_inferior": 0.066189,
+          "ic95_superior": 0.093229,
+          "tamanho_efeito_dz": 0.572258,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 222,
+          "empates": 137,
+          "derrotas_a": 41,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "ColBERT",
+          "modelo_b": "Contriever-MSMARCO",
+          "diferenca_media_a_menos_b": 0.028599,
+          "ic95_inferior": 0.011559,
+          "ic95_superior": 0.04598,
+          "tamanho_efeito_dz": 0.162626,
+          "p_bootstrap": 0.001,
+          "p_permutacao": 0.0013,
+          "vitorias_a": 172,
+          "empates": 133,
+          "derrotas_a": 95,
+          "p_bootstrap_holm": 0.002,
+          "p_permutacao_holm": 0.0026,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "ColBERT",
+          "modelo_b": "SBERT-MSMARCO",
+          "diferenca_media_a_menos_b": 0.1041,
+          "ic95_inferior": 0.087652,
+          "ic95_superior": 0.121472,
+          "tamanho_efeito_dz": 0.600796,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 240,
+          "empates": 118,
+          "derrotas_a": 42,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "ColBERT",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.214779,
+          "ic95_inferior": 0.188753,
+          "ic95_superior": 0.24059,
+          "tamanho_efeito_dz": 0.820016,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 301,
+          "empates": 66,
+          "derrotas_a": 33,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "Contriever-MSMARCO",
+          "modelo_b": "SBERT-MSMARCO",
+          "diferenca_media_a_menos_b": 0.075502,
+          "ic95_inferior": 0.060664,
+          "ic95_superior": 0.090849,
+          "tamanho_efeito_dz": 0.48882,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 214,
+          "empates": 131,
+          "derrotas_a": 55,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "Contriever-MSMARCO",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.186181,
+          "ic95_inferior": 0.159652,
+          "ic95_superior": 0.212896,
+          "tamanho_efeito_dz": 0.68691,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 282,
+          "empates": 65,
+          "derrotas_a": 53,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "SBERT-MSMARCO",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.110679,
+          "ic95_inferior": 0.081778,
+          "ic95_superior": 0.139099,
+          "tamanho_efeito_dz": 0.383327,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 244,
+          "empates": 67,
+          "derrotas_a": 89,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        }
+      ]
+    },
+    "mrr_10": {
+      "papel": "exploratoria",
+      "modelos": [
+        "BM25",
+        "ColBERT",
+        "Contriever-MSMARCO",
+        "SBERT-MSMARCO",
+        "TF-IDF"
+      ],
+      "n_queries": 400,
+      "ranking": [
+        {
+          "posicao": 1,
+          "modelo": "ColBERT",
+          "media": 0.758281,
+          "superior_a_com_ic95_excluindo_zero": [
+            "BM25",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "BM25",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "BM25",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 2,
+          "modelo": "Contriever-MSMARCO",
+          "media": 0.745324,
+          "superior_a_com_ic95_excluindo_zero": [
+            "BM25",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "BM25",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "BM25",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 3,
+          "modelo": "SBERT-MSMARCO",
+          "media": 0.689005,
+          "superior_a_com_ic95_excluindo_zero": [
+            "BM25",
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "BM25",
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "BM25",
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 4,
+          "modelo": "BM25",
+          "media": 0.610486,
+          "superior_a_com_ic95_excluindo_zero": [
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 5,
+          "modelo": "TF-IDF",
+          "media": 0.419241,
+          "superior_a_com_ic95_excluindo_zero": [],
+          "superior_a_com_holm_0_05": [],
+          "superior_a_com_permutacao_holm_0_05": []
+        }
+      ],
+      "comparacoes": [
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "ColBERT",
+          "diferenca_media_a_menos_b": -0.147795,
+          "ic95_inferior": -0.187269,
+          "ic95_superior": -0.107938,
+          "tamanho_efeito_dz": -0.369239,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 50,
+          "empates": 207,
+          "derrotas_a": 143,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "Contriever-MSMARCO",
+          "diferenca_media_a_menos_b": -0.134838,
+          "ic95_inferior": -0.175624,
+          "ic95_superior": -0.094845,
+          "tamanho_efeito_dz": -0.32898,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 58,
+          "empates": 206,
+          "derrotas_a": 136,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "SBERT-MSMARCO",
+          "diferenca_media_a_menos_b": -0.078519,
+          "ic95_inferior": -0.120815,
+          "ic95_superior": -0.036163,
+          "tamanho_efeito_dz": -0.18232,
+          "p_bootstrap": 0.0004,
+          "p_permutacao": 0.0003,
+          "vitorias_a": 79,
+          "empates": 200,
+          "derrotas_a": 121,
+          "p_bootstrap_holm": 0.0012,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.191245,
+          "ic95_inferior": 0.151778,
+          "ic95_superior": 0.230852,
+          "tamanho_efeito_dz": 0.477077,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 176,
+          "empates": 183,
+          "derrotas_a": 41,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "ColBERT",
+          "modelo_b": "Contriever-MSMARCO",
+          "diferenca_media_a_menos_b": 0.012956,
+          "ic95_inferior": -0.018045,
+          "ic95_superior": 0.044003,
+          "tamanho_efeito_dz": 0.041167,
+          "p_bootstrap": 0.408659,
+          "p_permutacao": 0.408259,
+          "vitorias_a": 77,
+          "empates": 255,
+          "derrotas_a": 68,
+          "p_bootstrap_holm": 0.408659,
+          "p_permutacao_holm": 0.408259,
+          "significativo_holm_0_05": false,
+          "significativo_permutacao_holm_0_05": false
+        },
+        {
+          "modelo_a": "ColBERT",
+          "modelo_b": "SBERT-MSMARCO",
+          "diferenca_media_a_menos_b": 0.069276,
+          "ic95_inferior": 0.038912,
+          "ic95_superior": 0.10044,
+          "tamanho_efeito_dz": 0.223026,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 96,
+          "empates": 263,
+          "derrotas_a": 41,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "ColBERT",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.33904,
+          "ic95_inferior": 0.293819,
+          "ic95_superior": 0.383975,
+          "tamanho_efeito_dz": 0.738519,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 230,
+          "empates": 141,
+          "derrotas_a": 29,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "Contriever-MSMARCO",
+          "modelo_b": "SBERT-MSMARCO",
+          "diferenca_media_a_menos_b": 0.056319,
+          "ic95_inferior": 0.0247,
+          "ic95_superior": 0.088597,
+          "tamanho_efeito_dz": 0.172884,
+          "p_bootstrap": 0.0005,
+          "p_permutacao": 0.0004,
+          "vitorias_a": 93,
+          "empates": 256,
+          "derrotas_a": 51,
+          "p_bootstrap_holm": 0.0012,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "Contriever-MSMARCO",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.326083,
+          "ic95_inferior": 0.279832,
+          "ic95_superior": 0.3717,
+          "tamanho_efeito_dz": 0.694446,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 216,
+          "empates": 150,
+          "derrotas_a": 34,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "SBERT-MSMARCO",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.269764,
+          "ic95_inferior": 0.222918,
+          "ic95_superior": 0.315296,
+          "tamanho_efeito_dz": 0.569216,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 203,
+          "empates": 149,
+          "derrotas_a": 48,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        }
+      ]
+    },
+    "map_cut_10": {
+      "papel": "exploratoria",
+      "modelos": [
+        "BM25",
+        "ColBERT",
+        "Contriever-MSMARCO",
+        "SBERT-MSMARCO",
+        "TF-IDF"
+      ],
+      "n_queries": 400,
+      "ranking": [
+        {
+          "posicao": 1,
+          "modelo": "ColBERT",
+          "media": 0.214935,
+          "superior_a_com_ic95_excluindo_zero": [
+            "BM25",
+            "Contriever-MSMARCO",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "BM25",
+            "Contriever-MSMARCO",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "BM25",
+            "Contriever-MSMARCO",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 2,
+          "modelo": "Contriever-MSMARCO",
+          "media": 0.199406,
+          "superior_a_com_ic95_excluindo_zero": [
+            "BM25",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "BM25",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "BM25",
+            "SBERT-MSMARCO",
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 3,
+          "modelo": "SBERT-MSMARCO",
+          "media": 0.175156,
+          "superior_a_com_ic95_excluindo_zero": [
+            "BM25",
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "BM25",
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "BM25",
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 4,
+          "modelo": "BM25",
+          "media": 0.151944,
+          "superior_a_com_ic95_excluindo_zero": [
+            "TF-IDF"
+          ],
+          "superior_a_com_holm_0_05": [
+            "TF-IDF"
+          ],
+          "superior_a_com_permutacao_holm_0_05": [
+            "TF-IDF"
+          ]
+        },
+        {
+          "posicao": 5,
+          "modelo": "TF-IDF",
+          "media": 0.081054,
+          "superior_a_com_ic95_excluindo_zero": [],
+          "superior_a_com_holm_0_05": [],
+          "superior_a_com_permutacao_holm_0_05": []
+        }
+      ],
+      "comparacoes": [
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "ColBERT",
+          "diferenca_media_a_menos_b": -0.062991,
+          "ic95_inferior": -0.080359,
+          "ic95_superior": -0.045988,
+          "tamanho_efeito_dz": -0.36032,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 98,
+          "empates": 49,
+          "derrotas_a": 253,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "Contriever-MSMARCO",
+          "diferenca_media_a_menos_b": -0.047461,
+          "ic95_inferior": -0.063768,
+          "ic95_superior": -0.03187,
+          "tamanho_efeito_dz": -0.290739,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 129,
+          "empates": 51,
+          "derrotas_a": 220,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "SBERT-MSMARCO",
+          "diferenca_media_a_menos_b": -0.023211,
+          "ic95_inferior": -0.03987,
+          "ic95_superior": -0.007475,
+          "tamanho_efeito_dz": -0.142223,
+          "p_bootstrap": 0.0045,
+          "p_permutacao": 0.0044,
+          "vitorias_a": 145,
+          "empates": 54,
+          "derrotas_a": 201,
+          "p_bootstrap_holm": 0.008999,
+          "p_permutacao_holm": 0.008799,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "BM25",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.070891,
+          "ic95_inferior": 0.058932,
+          "ic95_superior": 0.083917,
+          "tamanho_efeito_dz": 0.557254,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 265,
+          "empates": 89,
+          "derrotas_a": 46,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "ColBERT",
+          "modelo_b": "Contriever-MSMARCO",
+          "diferenca_media_a_menos_b": 0.015529,
+          "ic95_inferior": 0.003952,
+          "ic95_superior": 0.027302,
+          "tamanho_efeito_dz": 0.129103,
+          "p_bootstrap": 0.010599,
+          "p_permutacao": 0.009499,
+          "vitorias_a": 199,
+          "empates": 70,
+          "derrotas_a": 131,
+          "p_bootstrap_holm": 0.010599,
+          "p_permutacao_holm": 0.009499,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "ColBERT",
+          "modelo_b": "SBERT-MSMARCO",
+          "diferenca_media_a_menos_b": 0.039779,
+          "ic95_inferior": 0.026959,
+          "ic95_superior": 0.053828,
+          "tamanho_efeito_dz": 0.285432,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 221,
+          "empates": 70,
+          "derrotas_a": 109,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "ColBERT",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.133881,
+          "ic95_inferior": 0.114479,
+          "ic95_superior": 0.153786,
+          "tamanho_efeito_dz": 0.670658,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 327,
+          "empates": 34,
+          "derrotas_a": 39,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "Contriever-MSMARCO",
+          "modelo_b": "SBERT-MSMARCO",
+          "diferenca_media_a_menos_b": 0.02425,
+          "ic95_inferior": 0.012509,
+          "ic95_superior": 0.037064,
+          "tamanho_efeito_dz": 0.192575,
+          "p_bootstrap": 0.0002,
+          "p_permutacao": 0.0002,
+          "vitorias_a": 185,
+          "empates": 75,
+          "derrotas_a": 140,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "Contriever-MSMARCO",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.118352,
+          "ic95_inferior": 0.09986,
+          "ic95_superior": 0.13776,
+          "tamanho_efeito_dz": 0.609036,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 306,
+          "empates": 45,
+          "derrotas_a": 49,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        },
+        {
+          "modelo_a": "SBERT-MSMARCO",
+          "modelo_b": "TF-IDF",
+          "diferenca_media_a_menos_b": 0.094102,
+          "ic95_inferior": 0.076806,
+          "ic95_superior": 0.112467,
+          "tamanho_efeito_dz": 0.523783,
+          "p_bootstrap": 0.0001,
+          "p_permutacao": 0.0001,
+          "vitorias_a": 284,
+          "empates": 54,
+          "derrotas_a": 62,
+          "p_bootstrap_holm": 0.001,
+          "p_permutacao_holm": 0.001,
+          "significativo_holm_0_05": true,
+          "significativo_permutacao_holm_0_05": true
+        }
+      ]
+    }
+  },
+  "ranking_tempo_total_segundos": [
+    {
+      "posicao": 1,
+      "modelo": "BM25",
+      "tempo_total_segundos": 332.169793
+    },
+    {
+      "posicao": 2,
+      "modelo": "TF-IDF",
+      "tempo_total_segundos": 333.952073
+    },
+    {
+      "posicao": 3,
+      "modelo": "ColBERT",
+      "tempo_total_segundos": 3443.261649
+    },
+    {
+      "posicao": 4,
+      "modelo": "Contriever-MSMARCO",
+      "tempo_total_segundos": 3596.355556
+    },
+    {
+      "posicao": 5,
+      "modelo": "SBERT-MSMARCO",
+      "tempo_total_segundos": 3683.277219
+    }
+  ],
+  "sem_medicao_tempo_total_segundos": [],
+  "ranking_memoria_gpu_pico_mb": [
+    {
+      "posicao": 1,
+      "modelo": "Contriever-MSMARCO",
+      "memoria_gpu_pico_mb": 2147.88916
+    },
+    {
+      "posicao": 2,
+      "modelo": "SBERT-MSMARCO",
+      "memoria_gpu_pico_mb": 2147.88916
+    },
+    {
+      "posicao": 3,
+      "modelo": "ColBERT",
+      "memoria_gpu_pico_mb": 2579.995117
+    },
+    {
+      "posicao": 4,
+      "modelo": "TF-IDF",
+      "memoria_gpu_pico_mb": 6342.627441
+    },
+    {
+      "posicao": 5,
+      "modelo": "BM25",
+      "memoria_gpu_pico_mb": 6412.92627
+    }
+  ],
+  "sem_medicao_memoria_gpu_pico_mb": [],
+  "ranking_memoria_gpu_reservada_pico_mb": [
+    {
+      "posicao": 1,
+      "modelo": "ColBERT",
+      "memoria_gpu_reservada_pico_mb": 2972.0
+    },
+    {
+      "posicao": 2,
+      "modelo": "Contriever-MSMARCO",
+      "memoria_gpu_reservada_pico_mb": 3322.0
+    },
+    {
+      "posicao": 3,
+      "modelo": "SBERT-MSMARCO",
+      "memoria_gpu_reservada_pico_mb": 3322.0
+    },
+    {
+      "posicao": 4,
+      "modelo": "BM25",
+      "memoria_gpu_reservada_pico_mb": 7212.0
+    },
+    {
+      "posicao": 5,
+      "modelo": "TF-IDF",
+      "memoria_gpu_reservada_pico_mb": 7212.0
+    }
+  ],
+  "sem_medicao_memoria_gpu_reservada_pico_mb": [],
+  "ranking_memoria_ram_pico_mb": [
+    {
+      "posicao": 1,
+      "modelo": "TF-IDF",
+      "memoria_ram_pico_mb": 9772.382812
+    },
+    {
+      "posicao": 2,
+      "modelo": "BM25",
+      "memoria_ram_pico_mb": 13441.410156
+    },
+    {
+      "posicao": 3,
+      "modelo": "Contriever-MSMARCO",
+      "memoria_ram_pico_mb": 19203.277344
+    },
+    {
+      "posicao": 4,
+      "modelo": "SBERT-MSMARCO",
+      "memoria_ram_pico_mb": 20177.976562
+    },
+    {
+      "posicao": 5,
+      "modelo": "ColBERT",
+      "memoria_ram_pico_mb": 23459.464844
+    }
+  ],
+  "sem_medicao_memoria_ram_pico_mb": [],
+  "ranking_tamanho_indice_mb": [
+    {
+      "posicao": 1,
+      "modelo": "TF-IDF",
+      "tamanho_indice_mb": 1006.824093
+    },
+    {
+      "posicao": 2,
+      "modelo": "BM25",
+      "tamanho_indice_mb": 1116.428909
+    },
+    {
+      "posicao": 3,
+      "modelo": "Contriever-MSMARCO",
+      "tamanho_indice_mb": 6790.901367
+    },
+    {
+      "posicao": 4,
+      "modelo": "SBERT-MSMARCO",
+      "tamanho_indice_mb": 6790.901367
+    },
+    {
+      "posicao": 5,
+      "modelo": "ColBERT",
+      "tamanho_indice_mb": 72729.389893
+    }
+  ],
+  "sem_medicao_tamanho_indice_mb": []
+}

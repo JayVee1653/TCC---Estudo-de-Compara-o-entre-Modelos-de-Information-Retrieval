@@ -1,0 +1,385 @@
+{
+  "configuracao": {
+    "dataset": "nfcorpus",
+    "model_name": "sklearn.feature_extraction.text.TfidfVectorizer - analisador estilo Elasticsearch (BEIR)",
+    "model_label": "tfidf",
+    "model_title": "TF-IDF",
+    "top_k": 100,
+    "k_metrics": [1, 5, 10, 20, 50, 100],
+    "paired_metrics": [
+      "ndcg_cut_10",
+      "recall_10",
+      "recall_100",
+      "mrr_10",
+      "map_cut_10"
+    ],
+    "seed": 42,
+    "bootstrap_resamples": 10000,
+    "permutation_resamples": 10000,
+    "primary_metric": "ndcg_cut_10",
+    "qual_sample_count": 30,
+    "qual_top_docs": 10,
+    "qual_relevant_docs": 10,
+    "doc_preview_chars": 400,
+    "ignore_self_retrieval": false,
+    "recompute_from_run": false,
+    "compress_run": false,
+    "use_gpu_search": true,
+    "model_metadata": {
+      "dispositivo_busca": "GPU"
+    },
+    "max_features": null,
+    "ngram_range": [1, 1],
+    "analyzer": "elasticsearch_english",
+    "sublinear_tf": true,
+    "smooth_idf": true,
+    "norm": "l2",
+    "search_query_batch": 64,
+    "corpus_chunk_size": 250000,
+    "total_documentos": 3633,
+    "total_queries": 323
+  },
+  "metricas": {
+    "ndcg": {
+      "@1": {
+        "media": 0.424149,
+        "desvio_padrao": 0.485477,
+        "ic95_inferior": 0.371517,
+        "ic95_superior": 0.47678
+      },
+      "@5": {
+        "media": 0.354074,
+        "desvio_padrao": 0.347238,
+        "ic95_inferior": 0.316803,
+        "ic95_superior": 0.392214
+      },
+      "@10": {
+        "media": 0.32011,
+        "desvio_padrao": 0.3136,
+        "ic95_inferior": 0.286331,
+        "ic95_superior": 0.354994
+      },
+      "@20": {
+        "media": 0.296436,
+        "desvio_padrao": 0.290054,
+        "ic95_inferior": 0.265329,
+        "ic95_superior": 0.328357
+      },
+      "@50": {
+        "media": 0.276218,
+        "desvio_padrao": 0.269129,
+        "ic95_inferior": 0.24771,
+        "ic95_superior": 0.305984
+      },
+      "@100": {
+        "media": 0.273491,
+        "desvio_padrao": 0.258825,
+        "ic95_inferior": 0.246479,
+        "ic95_superior": 0.301705
+      }
+    },
+    "map": {
+      "@1": {
+        "media": 0.055668,
+        "desvio_padrao": 0.157877,
+        "ic95_inferior": 0.039728,
+        "ic95_superior": 0.07405
+      },
+      "@5": {
+        "media": 0.10463,
+        "desvio_padrao": 0.210918,
+        "ic95_inferior": 0.082732,
+        "ic95_superior": 0.128461
+      },
+      "@10": {
+        "media": 0.12029,
+        "desvio_padrao": 0.219748,
+        "ic95_inferior": 0.097333,
+        "ic95_superior": 0.144661
+      },
+      "@20": {
+        "media": 0.13137,
+        "desvio_padrao": 0.224782,
+        "ic95_inferior": 0.107609,
+        "ic95_superior": 0.156366
+      },
+      "@50": {
+        "media": 0.14028,
+        "desvio_padrao": 0.225377,
+        "ic95_inferior": 0.116489,
+        "ic95_superior": 0.165339
+      },
+      "@100": {
+        "media": 0.144413,
+        "desvio_padrao": 0.225446,
+        "ic95_inferior": 0.120496,
+        "ic95_superior": 0.16947
+      }
+    },
+    "mrr": {
+      "@1": {
+        "media": 0.448916,
+        "desvio_padrao": 0.498155,
+        "ic95_inferior": 0.396207,
+        "ic95_superior": 0.501548
+      },
+      "@5": {
+        "media": 0.522807,
+        "desvio_padrao": 0.454341,
+        "ic95_inferior": 0.473891,
+        "ic95_superior": 0.571673
+      },
+      "@10": {
+        "media": 0.528301,
+        "desvio_padrao": 0.448784,
+        "ic95_inferior": 0.479818,
+        "ic95_superior": 0.576695
+      },
+      "@20": {
+        "media": 0.531115,
+        "desvio_padrao": 0.445689,
+        "ic95_inferior": 0.483023,
+        "ic95_superior": 0.578918
+      },
+      "@50": {
+        "media": 0.532547,
+        "desvio_padrao": 0.444027,
+        "ic95_inferior": 0.484556,
+        "ic95_superior": 0.580163
+      },
+      "@100": {
+        "media": 0.532835,
+        "desvio_padrao": 0.443685,
+        "ic95_inferior": 0.484863,
+        "ic95_superior": 0.580376
+      }
+    },
+    "precisao": {
+      "@1": {
+        "media": 0.442724,
+        "desvio_padrao": 0.497479,
+        "ic95_inferior": 0.390093,
+        "ic95_superior": 0.495356
+      },
+      "@5": {
+        "media": 0.301548,
+        "desvio_padrao": 0.313413,
+        "ic95_inferior": 0.268731,
+        "ic95_superior": 0.336842
+      },
+      "@10": {
+        "media": 0.229412,
+        "desvio_padrao": 0.262161,
+        "ic95_inferior": 0.201548,
+        "ic95_superior": 0.258824
+      },
+      "@20": {
+        "media": 0.16935,
+        "desvio_padrao": 0.212801,
+        "ic95_inferior": 0.146904,
+        "ic95_superior": 0.193344
+      },
+      "@50": {
+        "media": 0.102601,
+        "desvio_padrao": 0.148636,
+        "ic95_inferior": 0.086935,
+        "ic95_superior": 0.119567
+      },
+      "@100": {
+        "media": 0.065108,
+        "desvio_padrao": 0.10157,
+        "ic95_inferior": 0.054427,
+        "ic95_superior": 0.076812
+      }
+    },
+    "recall": {
+      "@1": {
+        "media": 0.055668,
+        "desvio_padrao": 0.157877,
+        "ic95_inferior": 0.039728,
+        "ic95_superior": 0.07405
+      },
+      "@5": {
+        "media": 0.127001,
+        "desvio_padrao": 0.22987,
+        "ic95_inferior": 0.103026,
+        "ic95_superior": 0.152848
+      },
+      "@10": {
+        "media": 0.156753,
+        "desvio_padrao": 0.249338,
+        "ic95_inferior": 0.130665,
+        "ic95_superior": 0.18455
+      },
+      "@20": {
+        "media": 0.184004,
+        "desvio_padrao": 0.255519,
+        "ic95_inferior": 0.157209,
+        "ic95_superior": 0.212587
+      },
+      "@50": {
+        "media": 0.219029,
+        "desvio_padrao": 0.259722,
+        "ic95_inferior": 0.192083,
+        "ic95_superior": 0.247852
+      },
+      "@100": {
+        "media": 0.247377,
+        "desvio_padrao": 0.265461,
+        "ic95_inferior": 0.219516,
+        "ic95_superior": 0.276513
+      }
+    }
+  },
+  "curva_precisao_recall": {
+    "colunas": [
+      "k",
+      "precisao",
+      "recall"
+    ],
+    "pontos": [
+      [1, 0.448916, 0.056331],
+      [2, 0.394737, 0.083928],
+      [3, 0.349845, 0.102525],
+      [4, 0.324303, 0.116417],
+      [5, 0.301548, 0.127001],
+      [6, 0.282766, 0.134541],
+      [7, 0.268465, 0.140761],
+      [8, 0.25387, 0.147059],
+      [9, 0.240798, 0.150768],
+      [10, 0.229412, 0.156753],
+      [11, 0.221222, 0.160635],
+      [12, 0.214138, 0.165731],
+      [13, 0.208145, 0.168473],
+      [14, 0.201681, 0.17136],
+      [15, 0.19484, 0.173665],
+      [16, 0.190209, 0.176406],
+      [17, 0.185212, 0.18015],
+      [18, 0.179395, 0.181533],
+      [19, 0.174841, 0.183117],
+      [20, 0.169505, 0.184076],
+      [21, 0.164824, 0.185763],
+      [22, 0.160146, 0.186768],
+      [23, 0.156414, 0.188004],
+      [24, 0.153122, 0.190327],
+      [25, 0.149845, 0.191767],
+      [26, 0.14694, 0.192979],
+      [27, 0.14425, 0.194548],
+      [28, 0.142083, 0.196593],
+      [29, 0.139426, 0.197759],
+      [30, 0.136739, 0.19962],
+      [31, 0.134525, 0.201411],
+      [32, 0.132063, 0.202568],
+      [33, 0.130312, 0.204171],
+      [34, 0.128301, 0.205183],
+      [35, 0.126581, 0.207023],
+      [36, 0.124527, 0.207825],
+      [37, 0.122584, 0.208452],
+      [38, 0.120906, 0.210021],
+      [39, 0.119235, 0.210872],
+      [40, 0.117802, 0.212087],
+      [41, 0.116665, 0.212866],
+      [42, 0.115288, 0.213751],
+      [43, 0.113327, 0.214046],
+      [44, 0.111244, 0.214426],
+      [45, 0.109735, 0.215394],
+      [46, 0.108359, 0.216637],
+      [47, 0.106844, 0.217359],
+      [48, 0.105263, 0.217858],
+      [49, 0.103936, 0.218446],
+      [50, 0.102601, 0.219029],
+      [51, 0.101135, 0.219366],
+      [52, 0.100083, 0.220486],
+      [53, 0.098779, 0.221396],
+      [54, 0.097695, 0.22209],
+      [55, 0.096707, 0.222564],
+      [56, 0.095533, 0.2232],
+      [57, 0.094563, 0.223864],
+      [58, 0.093573, 0.224574],
+      [59, 0.092669, 0.225104],
+      [60, 0.091538, 0.225759],
+      [61, 0.090545, 0.226253],
+      [62, 0.089733, 0.227205],
+      [63, 0.088948, 0.229198],
+      [64, 0.087993, 0.229539],
+      [65, 0.087021, 0.229958],
+      [66, 0.086124, 0.230756],
+      [67, 0.085116, 0.230995],
+      [68, 0.084138, 0.231421],
+      [69, 0.083098, 0.231652],
+      [70, 0.082309, 0.233201],
+      [71, 0.081716, 0.233942],
+      [72, 0.080882, 0.234385],
+      [73, 0.080198, 0.234749],
+      [74, 0.079491, 0.235009],
+      [75, 0.079009, 0.2358],
+      [76, 0.078296, 0.236133],
+      [77, 0.0776, 0.236967],
+      [78, 0.076963, 0.237391],
+      [79, 0.076302, 0.238042],
+      [80, 0.075813, 0.238561],
+      [81, 0.075221, 0.239265],
+      [82, 0.07453, 0.239558],
+      [83, 0.073968, 0.240116],
+      [84, 0.073419, 0.241219],
+      [85, 0.072846, 0.241531],
+      [86, 0.072143, 0.241723],
+      [87, 0.071634, 0.242013],
+      [88, 0.071067, 0.242191],
+      [89, 0.070546, 0.242671],
+      [90, 0.069969, 0.242823],
+      [91, 0.069608, 0.243806],
+      [92, 0.069188, 0.244309],
+      [93, 0.068578, 0.24454],
+      [94, 0.068013, 0.244689],
+      [95, 0.06746, 0.244934],
+      [96, 0.066983, 0.245215],
+      [97, 0.066548, 0.245685],
+      [98, 0.066121, 0.247017],
+      [99, 0.065672, 0.247216],
+      [100, 0.065108, 0.247377]
+    ]
+  },
+  "recursos": {
+    "tempo_total": "1 segundo",
+    "tempo_total_segundos": 1.262345,
+    "memoria_gpu_pico_mb": 41.054688,
+    "memoria_gpu_reservada_pico_mb": 44.0,
+    "memoria_ram_pico_mb": 650.382812,
+    "memoria_ram_rss_pico_mb": 666.214844,
+    "memoria_ram_base_mb": 539.777344,
+    "tamanho_indice_mb": 2.995674
+  },
+  "comparacao_literatura": null,
+  "convencoes": {
+    "desvio_padrao": "amostral (ddof=1)"
+  },
+  "execucao": {
+    "ambiente": {
+      "python": "3.12.10",
+      "sistema": "Windows-11-10.0.26300-SP0",
+      "cpu": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+      "nucleos_cpu": 12,
+      "ram_total_mb": 32657.007812,
+      "gpu": "AMD Radeon RX 9070",
+      "gpu_memoria_total_mb": 16304.0,
+      "backend_gpu": "ROCm/HIP",
+      "cuda": null,
+      "hip": "7.2.53211-158bd99533",
+      "pacotes": {
+        "torch": "2.9.1+rocm7.2.1",
+        "transformers": "5.22.1",
+        "sentence-transformers": "6.2.0",
+        "beir": "2.2.0",
+        "pytrec-eval": null,
+        "scikit-learn": "1.9.1",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "nltk": "3.10.4",
+        "huggingface-hub": "2.4.0",
+        "psutil": "7.2.2"
+      }
+    },
+    "arquivo_run": "resultados\\tfidf_nfcorpus\\Run TF-IDF - nfcorpus.txt"
+  }
+}

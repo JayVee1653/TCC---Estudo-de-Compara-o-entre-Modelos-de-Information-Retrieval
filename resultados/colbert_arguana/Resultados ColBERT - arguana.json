@@ -1,0 +1,392 @@
+{
+  "configuracao": {
+    "dataset": "arguana",
+    "model_name": "colbert-ir/colbertv2.0",
+    "model_label": "colbert",
+    "model_title": "ColBERT",
+    "top_k": 100,
+    "k_metrics": [1, 5, 10, 20, 50, 100],
+    "paired_metrics": [
+      "ndcg_cut_10",
+      "recall_10",
+      "recall_100",
+      "mrr_10",
+      "map_cut_10"
+    ],
+    "seed": 42,
+    "bootstrap_resamples": 10000,
+    "permutation_resamples": 10000,
+    "primary_metric": "ndcg_cut_10",
+    "qual_sample_count": 30,
+    "qual_top_docs": 10,
+    "qual_relevant_docs": 10,
+    "doc_preview_chars": 400,
+    "ignore_self_retrieval": true,
+    "recompute_from_run": false,
+    "compress_run": false,
+    "use_gpu_search": true,
+    "model_metadata": {},
+    "batch_size": 128,
+    "query_batch_size": 64,
+    "search_query_batch": 4,
+    "corpus_chunk_size": 1024,
+    "max_query_len": 512,
+    "max_doc_len": 512,
+    "query_attend_to_mask_tokens": false,
+    "fp16": true,
+    "attn_implementation": "sdpa",
+    "total_documentos": 8674,
+    "total_queries": 1406
+  },
+  "metricas": {
+    "ndcg": {
+      "@1": {
+        "media": 0.204836,
+        "desvio_padrao": 0.403726,
+        "ic95_inferior": 0.184211,
+        "ic95_superior": 0.226174
+      },
+      "@5": {
+        "media": 0.366331,
+        "desvio_padrao": 0.396768,
+        "ic95_inferior": 0.346,
+        "ic95_superior": 0.387176
+      },
+      "@10": {
+        "media": 0.419665,
+        "desvio_padrao": 0.364451,
+        "ic95_inferior": 0.400744,
+        "ic95_superior": 0.438605
+      },
+      "@20": {
+        "media": 0.450068,
+        "desvio_padrao": 0.337905,
+        "ic95_inferior": 0.4327,
+        "ic95_superior": 0.46768
+      },
+      "@50": {
+        "media": 0.468594,
+        "desvio_padrao": 0.317668,
+        "ic95_inferior": 0.451942,
+        "ic95_superior": 0.485195
+      },
+      "@100": {
+        "media": 0.475162,
+        "desvio_padrao": 0.30951,
+        "ic95_inferior": 0.459179,
+        "ic95_superior": 0.491362
+      }
+    },
+    "map": {
+      "@1": {
+        "media": 0.204836,
+        "desvio_padrao": 0.403726,
+        "ic95_inferior": 0.184211,
+        "ic95_superior": 0.226174
+      },
+      "@5": {
+        "media": 0.316975,
+        "desvio_padrao": 0.386231,
+        "ic95_inferior": 0.297297,
+        "ic95_superior": 0.337091
+      },
+      "@10": {
+        "media": 0.338974,
+        "desvio_padrao": 0.37117,
+        "ic95_inferior": 0.319772,
+        "ic95_superior": 0.358234
+      },
+      "@20": {
+        "media": 0.34751,
+        "desvio_padrao": 0.364055,
+        "ic95_inferior": 0.328735,
+        "ic95_superior": 0.36642
+      },
+      "@50": {
+        "media": 0.350623,
+        "desvio_padrao": 0.361212,
+        "ic95_inferior": 0.331927,
+        "ic95_superior": 0.369406
+      },
+      "@100": {
+        "media": 0.351234,
+        "desvio_padrao": 0.360631,
+        "ic95_inferior": 0.33261,
+        "ic95_superior": 0.369963
+      }
+    },
+    "mrr": {
+      "@1": {
+        "media": 0.204836,
+        "desvio_padrao": 0.403726,
+        "ic95_inferior": 0.184211,
+        "ic95_superior": 0.226174
+      },
+      "@5": {
+        "media": 0.316856,
+        "desvio_padrao": 0.386201,
+        "ic95_inferior": 0.297119,
+        "ic95_superior": 0.336973
+      },
+      "@10": {
+        "media": 0.338856,
+        "desvio_padrao": 0.371145,
+        "ic95_inferior": 0.319653,
+        "ic95_superior": 0.358112
+      },
+      "@20": {
+        "media": 0.347392,
+        "desvio_padrao": 0.364032,
+        "ic95_inferior": 0.328666,
+        "ic95_superior": 0.366309
+      },
+      "@50": {
+        "media": 0.350504,
+        "desvio_padrao": 0.36119,
+        "ic95_inferior": 0.331876,
+        "ic95_superior": 0.369254
+      },
+      "@100": {
+        "media": 0.351116,
+        "desvio_padrao": 0.360609,
+        "ic95_inferior": 0.332544,
+        "ic95_superior": 0.369812
+      }
+    },
+    "precisao": {
+      "@1": {
+        "media": 0.204836,
+        "desvio_padrao": 0.403726,
+        "ic95_inferior": 0.184211,
+        "ic95_superior": 0.226174
+      },
+      "@5": {
+        "media": 0.103129,
+        "desvio_padrao": 0.099987,
+        "ic95_inferior": 0.098009,
+        "ic95_superior": 0.108535
+      },
+      "@10": {
+        "media": 0.068065,
+        "desvio_padrao": 0.046639,
+        "ic95_inferior": 0.065647,
+        "ic95_superior": 0.070484
+      },
+      "@20": {
+        "media": 0.039972,
+        "desvio_padrao": 0.020028,
+        "ic95_inferior": 0.038905,
+        "ic95_superior": 0.041038
+      },
+      "@50": {
+        "media": 0.017824,
+        "desvio_padrao": 0.00623,
+        "ic95_inferior": 0.017482,
+        "ic95_superior": 0.018151
+      },
+      "@100": {
+        "media": 0.00931,
+        "desvio_padrao": 0.002535,
+        "ic95_inferior": 0.009175,
+        "ic95_superior": 0.009438
+      }
+    },
+    "recall": {
+      "@1": {
+        "media": 0.204836,
+        "desvio_padrao": 0.403726,
+        "ic95_inferior": 0.184211,
+        "ic95_superior": 0.226174
+      },
+      "@5": {
+        "media": 0.515647,
+        "desvio_padrao": 0.499933,
+        "ic95_inferior": 0.490043,
+        "ic95_superior": 0.542674
+      },
+      "@10": {
+        "media": 0.680654,
+        "desvio_padrao": 0.466389,
+        "ic95_inferior": 0.656472,
+        "ic95_superior": 0.704836
+      },
+      "@20": {
+        "media": 0.799431,
+        "desvio_padrao": 0.400569,
+        "ic95_inferior": 0.778094,
+        "ic95_superior": 0.820768
+      },
+      "@50": {
+        "media": 0.891181,
+        "desvio_padrao": 0.311523,
+        "ic95_inferior": 0.874111,
+        "ic95_superior": 0.907539
+      },
+      "@100": {
+        "media": 0.93101,
+        "desvio_padrao": 0.253527,
+        "ic95_inferior": 0.917496,
+        "ic95_superior": 0.943812
+      }
+    }
+  },
+  "curva_precisao_recall": {
+    "colunas": [
+      "k",
+      "precisao",
+      "recall"
+    ],
+    "pontos": [
+      [1, 0.204836, 0.204836],
+      [2, 0.160384, 0.320768],
+      [3, 0.138217, 0.414651],
+      [4, 0.116465, 0.465861],
+      [5, 0.103129, 0.515647],
+      [6, 0.093291, 0.559744],
+      [7, 0.084739, 0.593172],
+      [8, 0.078236, 0.625889],
+      [9, 0.072625, 0.653627],
+      [10, 0.068065, 0.680654],
+      [11, 0.063559, 0.699147],
+      [12, 0.059803, 0.717639],
+      [13, 0.056461, 0.733997],
+      [14, 0.053292, 0.746088],
+      [15, 0.050782, 0.761735],
+      [16, 0.04832, 0.773115],
+      [17, 0.04577, 0.778094],
+      [18, 0.04386, 0.789474],
+      [19, 0.041851, 0.795164],
+      [20, 0.039972, 0.799431],
+      [21, 0.038305, 0.80441],
+      [22, 0.037049, 0.815078],
+      [23, 0.035778, 0.822902],
+      [24, 0.034406, 0.825747],
+      [25, 0.033229, 0.830725],
+      [26, 0.032088, 0.834282],
+      [27, 0.030952, 0.835704],
+      [28, 0.029948, 0.838549],
+      [29, 0.029087, 0.843528],
+      [30, 0.028284, 0.848506],
+      [31, 0.027509, 0.852774],
+      [32, 0.026738, 0.855619],
+      [33, 0.026014, 0.858464],
+      [34, 0.025312, 0.860597],
+      [35, 0.024629, 0.86202],
+      [36, 0.024044, 0.865576],
+      [37, 0.023471, 0.868421],
+      [38, 0.022872, 0.869132],
+      [39, 0.022322, 0.870555],
+      [40, 0.021835, 0.8734],
+      [41, 0.02132, 0.874111],
+      [42, 0.020846, 0.875533],
+      [43, 0.020411, 0.877667],
+      [44, 0.019995, 0.879801],
+      [45, 0.019583, 0.881223],
+      [46, 0.019157, 0.881223],
+      [47, 0.01881, 0.884068],
+      [48, 0.018448, 0.885491],
+      [49, 0.018115, 0.887624],
+      [50, 0.017824, 0.891181],
+      [51, 0.017488, 0.891892],
+      [52, 0.01722, 0.895448],
+      [53, 0.016962, 0.899004],
+      [54, 0.016688, 0.901138],
+      [55, 0.016423, 0.903272],
+      [56, 0.016143, 0.903983],
+      [57, 0.015872, 0.904694],
+      [58, 0.015659, 0.90825],
+      [59, 0.015394, 0.90825],
+      [60, 0.015138, 0.90825],
+      [61, 0.014901, 0.908962],
+      [62, 0.014684, 0.910384],
+      [63, 0.014451, 0.910384],
+      [64, 0.014236, 0.911095],
+      [65, 0.014028, 0.911807],
+      [66, 0.013815, 0.911807],
+      [67, 0.01363, 0.913229],
+      [68, 0.01343, 0.913229],
+      [69, 0.013266, 0.915363],
+      [70, 0.013087, 0.916074],
+      [71, 0.012912, 0.916785],
+      [72, 0.012733, 0.916785],
+      [73, 0.012568, 0.917496],
+      [74, 0.012418, 0.918919],
+      [75, 0.012262, 0.91963],
+      [76, 0.0121, 0.91963],
+      [77, 0.011943, 0.91963],
+      [78, 0.011799, 0.920341],
+      [79, 0.01165, 0.920341],
+      [80, 0.011522, 0.921764],
+      [81, 0.011389, 0.922475],
+      [82, 0.01125, 0.922475],
+      [83, 0.011114, 0.922475],
+      [84, 0.010982, 0.922475],
+      [85, 0.010853, 0.922475],
+      [86, 0.010743, 0.923898],
+      [87, 0.010628, 0.924609],
+      [88, 0.010515, 0.92532],
+      [89, 0.010405, 0.926031],
+      [90, 0.010297, 0.926743],
+      [91, 0.010184, 0.926743],
+      [92, 0.010081, 0.927454],
+      [93, 0.00998, 0.928165],
+      [94, 0.009889, 0.929587],
+      [95, 0.009785, 0.929587],
+      [96, 0.009691, 0.930299],
+      [97, 0.009591, 0.930299],
+      [98, 0.0095, 0.93101],
+      [99, 0.009404, 0.93101],
+      [100, 0.00931, 0.93101]
+    ]
+  },
+  "recursos": {
+    "tempo_total": "51 segundos",
+    "tempo_total_segundos": 50.732356,
+    "memoria_gpu_pico_mb": 2426.758789,
+    "memoria_gpu_reservada_pico_mb": 2586.0,
+    "memoria_ram_pico_mb": 2160.980469,
+    "memoria_ram_rss_pico_mb": 2172.738281,
+    "memoria_ram_base_mb": 574.421875,
+    "tamanho_indice_mb": 388.038086
+  },
+  "comparacao_literatura": {
+    "fonte": "ColBERTv2 (Santhanam et al., 2022), Tabela 5a",
+    "observacao": "Protocolo do artigo: doc_maxlen=300 e query_maxlen=32 (300 no ArguAna); compare com os max_len usados aqui.",
+    "ndcg_cut_10_publicado": 0.463,
+    "ndcg_cut_10_obtido": 0.419665,
+    "diferenca_obtido_menos_publicado": -0.043335,
+    "ic95_obtido": [0.400744, 0.438605],
+    "publicado_dentro_do_ic95": false
+  },
+  "convencoes": {
+    "desvio_padrao": "amostral (ddof=1)"
+  },
+  "execucao": {
+    "ambiente": {
+      "python": "3.12.10",
+      "sistema": "Windows-11-10.0.26300-SP0",
+      "cpu": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+      "nucleos_cpu": 12,
+      "ram_total_mb": 32657.007812,
+      "gpu": "AMD Radeon RX 9070",
+      "gpu_memoria_total_mb": 16304.0,
+      "backend_gpu": "ROCm/HIP",
+      "cuda": null,
+      "hip": "7.2.53211-158bd99533",
+      "pacotes": {
+        "torch": "2.9.1+rocm7.2.1",
+        "transformers": "5.22.1",
+        "sentence-transformers": "6.2.0",
+        "beir": "2.2.0",
+        "pytrec-eval": null,
+        "scikit-learn": "1.9.1",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "nltk": "3.10.4",
+        "huggingface-hub": "2.4.0",
+        "psutil": "7.2.2"
+      }
+    },
+    "arquivo_run": "resultados\\colbert_arguana\\Run ColBERT - arguana.txt"
+  }
+}

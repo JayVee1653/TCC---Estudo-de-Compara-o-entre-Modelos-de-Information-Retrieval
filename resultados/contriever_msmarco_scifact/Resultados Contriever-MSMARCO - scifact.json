@@ -1,0 +1,392 @@
+{
+  "configuracao": {
+    "dataset": "scifact",
+    "model_name": "facebook/contriever-msmarco",
+    "model_label": "contriever_msmarco",
+    "model_title": "Contriever-MSMARCO",
+    "top_k": 100,
+    "k_metrics": [1, 5, 10, 20, 50, 100],
+    "paired_metrics": [
+      "ndcg_cut_10",
+      "recall_10",
+      "recall_100",
+      "mrr_10",
+      "map_cut_10"
+    ],
+    "seed": 42,
+    "bootstrap_resamples": 10000,
+    "permutation_resamples": 10000,
+    "primary_metric": "ndcg_cut_10",
+    "qual_sample_count": 30,
+    "qual_top_docs": 10,
+    "qual_relevant_docs": 10,
+    "doc_preview_chars": 400,
+    "ignore_self_retrieval": false,
+    "recompute_from_run": false,
+    "compress_run": false,
+    "use_gpu_search": true,
+    "model_metadata": {},
+    "similarity": "dot",
+    "batch_size": 128,
+    "search_query_batch": 128,
+    "corpus_chunk_size": 250000,
+    "max_doc_len": 512,
+    "max_query_len": 64,
+    "normalize_embeddings": false,
+    "fp16": true,
+    "attn_implementation": "sdpa",
+    "total_documentos": 5183,
+    "total_queries": 300
+  },
+  "metricas": {
+    "ndcg": {
+      "@1": {
+        "media": 0.556667,
+        "desvio_padrao": 0.497609,
+        "ic95_inferior": 0.5,
+        "ic95_superior": 0.61
+      },
+      "@5": {
+        "media": 0.653543,
+        "desvio_padrao": 0.413101,
+        "ic95_inferior": 0.607789,
+        "ic95_superior": 0.699105
+      },
+      "@10": {
+        "media": 0.676821,
+        "desvio_padrao": 0.389196,
+        "ic95_inferior": 0.633042,
+        "ic95_superior": 0.71908
+      },
+      "@20": {
+        "media": 0.689785,
+        "desvio_padrao": 0.371354,
+        "ic95_inferior": 0.6482,
+        "ic95_superior": 0.730199
+      },
+      "@50": {
+        "media": 0.700506,
+        "desvio_padrao": 0.355214,
+        "ic95_inferior": 0.66105,
+        "ic95_superior": 0.739456
+      },
+      "@100": {
+        "media": 0.706372,
+        "desvio_padrao": 0.345384,
+        "ic95_inferior": 0.667927,
+        "ic95_superior": 0.744064
+      }
+    },
+    "map": {
+      "@1": {
+        "media": 0.533333,
+        "desvio_padrao": 0.49029,
+        "ic95_inferior": 0.477778,
+        "ic95_superior": 0.587222
+      },
+      "@5": {
+        "media": 0.616294,
+        "desvio_padrao": 0.429006,
+        "ic95_inferior": 0.56846,
+        "ic95_superior": 0.663231
+      },
+      "@10": {
+        "media": 0.627604,
+        "desvio_padrao": 0.418474,
+        "ic95_inferior": 0.581161,
+        "ic95_superior": 0.673327
+      },
+      "@20": {
+        "media": 0.631603,
+        "desvio_padrao": 0.413306,
+        "ic95_inferior": 0.585683,
+        "ic95_superior": 0.676583
+      },
+      "@50": {
+        "media": 0.633685,
+        "desvio_padrao": 0.410488,
+        "ic95_inferior": 0.588213,
+        "ic95_superior": 0.678289
+      },
+      "@100": {
+        "media": 0.634267,
+        "desvio_padrao": 0.409676,
+        "ic95_inferior": 0.588825,
+        "ic95_superior": 0.678783
+      }
+    },
+    "mrr": {
+      "@1": {
+        "media": 0.556667,
+        "desvio_padrao": 0.497609,
+        "ic95_inferior": 0.5,
+        "ic95_superior": 0.61
+      },
+      "@5": {
+        "media": 0.633222,
+        "desvio_padrao": 0.433091,
+        "ic95_inferior": 0.585167,
+        "ic95_superior": 0.680556
+      },
+      "@10": {
+        "media": 0.641484,
+        "desvio_padrao": 0.422037,
+        "ic95_inferior": 0.594442,
+        "ic95_superior": 0.687577
+      },
+      "@20": {
+        "media": 0.644911,
+        "desvio_padrao": 0.417076,
+        "ic95_inferior": 0.598736,
+        "ic95_superior": 0.690511
+      },
+      "@50": {
+        "media": 0.64643,
+        "desvio_padrao": 0.414777,
+        "ic95_inferior": 0.600303,
+        "ic95_superior": 0.691785
+      },
+      "@100": {
+        "media": 0.646948,
+        "desvio_padrao": 0.413977,
+        "ic95_inferior": 0.600898,
+        "ic95_superior": 0.692121
+      }
+    },
+    "precisao": {
+      "@1": {
+        "media": 0.556667,
+        "desvio_padrao": 0.497609,
+        "ic95_inferior": 0.5,
+        "ic95_superior": 0.61
+      },
+      "@5": {
+        "media": 0.164667,
+        "desvio_padrao": 0.109506,
+        "ic95_inferior": 0.152,
+        "ic95_superior": 0.176667
+      },
+      "@10": {
+        "media": 0.091333,
+        "desvio_padrao": 0.058905,
+        "ic95_inferior": 0.084667,
+        "ic95_superior": 0.098
+      },
+      "@20": {
+        "media": 0.0485,
+        "desvio_padrao": 0.028732,
+        "ic95_inferior": 0.045333,
+        "ic95_superior": 0.051833
+      },
+      "@50": {
+        "media": 0.020667,
+        "desvio_padrao": 0.011431,
+        "ic95_inferior": 0.0194,
+        "ic95_superior": 0.021933
+      },
+      "@100": {
+        "media": 0.0107,
+        "desvio_padrao": 0.005411,
+        "ic95_inferior": 0.010133,
+        "ic95_superior": 0.011333
+      }
+    },
+    "recall": {
+      "@1": {
+        "media": 0.533333,
+        "desvio_padrao": 0.49029,
+        "ic95_inferior": 0.477778,
+        "ic95_superior": 0.587222
+      },
+      "@5": {
+        "media": 0.745833,
+        "desvio_padrao": 0.424621,
+        "ic95_inferior": 0.697832,
+        "ic95_superior": 0.792836
+      },
+      "@10": {
+        "media": 0.813444,
+        "desvio_padrao": 0.381124,
+        "ic95_inferior": 0.769331,
+        "ic95_superior": 0.856
+      },
+      "@20": {
+        "media": 0.861889,
+        "desvio_padrao": 0.336412,
+        "ic95_inferior": 0.822886,
+        "ic95_superior": 0.899114
+      },
+      "@50": {
+        "media": 0.912,
+        "desvio_padrao": 0.278894,
+        "ic95_inferior": 0.879333,
+        "ic95_superior": 0.942008
+      },
+      "@100": {
+        "media": 0.947,
+        "desvio_padrao": 0.220119,
+        "ic95_inferior": 0.921333,
+        "ic95_superior": 0.970333
+      }
+    }
+  },
+  "curva_precisao_recall": {
+    "colunas": [
+      "k",
+      "precisao",
+      "recall"
+    ],
+    "pontos": [
+      [1, 0.556667, 0.533333],
+      [2, 0.326667, 0.611056],
+      [3, 0.242222, 0.673389],
+      [4, 0.195, 0.712111],
+      [5, 0.164667, 0.745833],
+      [6, 0.141111, 0.761944],
+      [7, 0.122857, 0.772611],
+      [8, 0.11125, 0.794278],
+      [9, 0.1, 0.804278],
+      [10, 0.091333, 0.813444],
+      [11, 0.083939, 0.823444],
+      [12, 0.077778, 0.828556],
+      [13, 0.072821, 0.841889],
+      [14, 0.067857, 0.843556],
+      [15, 0.064, 0.851889],
+      [16, 0.06, 0.851889],
+      [17, 0.056667, 0.855222],
+      [18, 0.053704, 0.858556],
+      [19, 0.050877, 0.858556],
+      [20, 0.0485, 0.861889],
+      [21, 0.046349, 0.865222],
+      [22, 0.044545, 0.869667],
+      [23, 0.042754, 0.873],
+      [24, 0.041389, 0.879667],
+      [25, 0.039733, 0.879667],
+      [26, 0.038333, 0.883],
+      [27, 0.036914, 0.883],
+      [28, 0.035714, 0.883667],
+      [29, 0.034483, 0.883667],
+      [30, 0.033444, 0.887],
+      [31, 0.032366, 0.887],
+      [32, 0.031458, 0.888667],
+      [33, 0.030606, 0.892],
+      [34, 0.029902, 0.898667],
+      [35, 0.029048, 0.898667],
+      [36, 0.028333, 0.902],
+      [37, 0.027568, 0.902],
+      [38, 0.026842, 0.902],
+      [39, 0.026154, 0.902],
+      [40, 0.0255, 0.902],
+      [41, 0.024878, 0.902],
+      [42, 0.024365, 0.905333],
+      [43, 0.023876, 0.908667],
+      [44, 0.023333, 0.908667],
+      [45, 0.022815, 0.908667],
+      [46, 0.022391, 0.910333],
+      [47, 0.021986, 0.912],
+      [48, 0.021528, 0.912],
+      [49, 0.021088, 0.912],
+      [50, 0.020667, 0.912],
+      [51, 0.020261, 0.912],
+      [52, 0.02, 0.917],
+      [53, 0.019623, 0.917],
+      [54, 0.019259, 0.917],
+      [55, 0.01903, 0.923667],
+      [56, 0.01875, 0.927],
+      [57, 0.018421, 0.927],
+      [58, 0.018103, 0.927],
+      [59, 0.01791, 0.933667],
+      [60, 0.017611, 0.933667],
+      [61, 0.017322, 0.933667],
+      [62, 0.017043, 0.933667],
+      [63, 0.016825, 0.937],
+      [64, 0.016563, 0.937],
+      [65, 0.016308, 0.937],
+      [66, 0.016061, 0.937],
+      [67, 0.015821, 0.937],
+      [68, 0.015588, 0.937],
+      [69, 0.015362, 0.937],
+      [70, 0.015143, 0.937],
+      [71, 0.01493, 0.937],
+      [72, 0.014722, 0.937],
+      [73, 0.014521, 0.937],
+      [74, 0.014324, 0.937],
+      [75, 0.014133, 0.937],
+      [76, 0.013947, 0.937],
+      [77, 0.013766, 0.937],
+      [78, 0.01359, 0.937],
+      [79, 0.013418, 0.937],
+      [80, 0.01325, 0.937],
+      [81, 0.013086, 0.937],
+      [82, 0.012927, 0.937],
+      [83, 0.012771, 0.937],
+      [84, 0.012619, 0.937],
+      [85, 0.012471, 0.937],
+      [86, 0.012326, 0.937],
+      [87, 0.012184, 0.937],
+      [88, 0.012045, 0.937],
+      [89, 0.01191, 0.937],
+      [90, 0.011815, 0.940333],
+      [91, 0.011685, 0.940333],
+      [92, 0.011558, 0.940333],
+      [93, 0.01147, 0.943667],
+      [94, 0.011348, 0.943667],
+      [95, 0.011228, 0.943667],
+      [96, 0.011111, 0.943667],
+      [97, 0.010997, 0.943667],
+      [98, 0.010918, 0.947],
+      [99, 0.010808, 0.947],
+      [100, 0.0107, 0.947]
+    ]
+  },
+  "recursos": {
+    "tempo_total": "15 segundos",
+    "tempo_total_segundos": 15.339517,
+    "memoria_gpu_pico_mb": 2149.63916,
+    "memoria_gpu_reservada_pico_mb": 2682.0,
+    "memoria_ram_pico_mb": 1155.917969,
+    "memoria_ram_rss_pico_mb": 1171.609375,
+    "memoria_ram_base_mb": 659.070312,
+    "tamanho_indice_mb": 7.592285
+  },
+  "comparacao_literatura": {
+    "fonte": "Contriever (Izacard et al.), repositorio oficial, contriever-msmarco",
+    "observacao": null,
+    "ndcg_cut_10_publicado": 0.677,
+    "ndcg_cut_10_obtido": 0.676821,
+    "diferenca_obtido_menos_publicado": -0.000179,
+    "ic95_obtido": [0.633042, 0.71908],
+    "publicado_dentro_do_ic95": true
+  },
+  "convencoes": {
+    "desvio_padrao": "amostral (ddof=1)"
+  },
+  "execucao": {
+    "ambiente": {
+      "python": "3.12.10",
+      "sistema": "Windows-11-10.0.26300-SP0",
+      "cpu": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+      "nucleos_cpu": 12,
+      "ram_total_mb": 32657.007812,
+      "gpu": "AMD Radeon RX 9070",
+      "gpu_memoria_total_mb": 16304.0,
+      "backend_gpu": "ROCm/HIP",
+      "cuda": null,
+      "hip": "7.2.53211-158bd99533",
+      "pacotes": {
+        "torch": "2.9.1+rocm7.2.1",
+        "transformers": "5.22.1",
+        "sentence-transformers": "6.2.0",
+        "beir": "2.2.0",
+        "pytrec-eval": null,
+        "scikit-learn": "1.9.1",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "nltk": "3.10.4",
+        "huggingface-hub": "2.4.0",
+        "psutil": "7.2.2"
+      }
+    },
+    "arquivo_run": "resultados\\contriever_msmarco_scifact\\Run Contriever-MSMARCO - scifact.txt"
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "configuracao": {
+    "dataset": "nfcorpus",
+    "model_name": "colbert-ir/colbertv2.0",
+    "model_label": "colbert",
+    "model_title": "ColBERT",
+    "top_k": 100,
+    "k_metrics": [1, 5, 10, 20, 50, 100],
+    "paired_metrics": [
+      "ndcg_cut_10",
+      "recall_10",
+      "recall_100",
+      "mrr_10",
+      "map_cut_10"
+    ],
+    "seed": 42,
+    "bootstrap_resamples": 10000,
+    "permutation_resamples": 10000,
+    "primary_metric": "ndcg_cut_10",
+    "qual_sample_count": 30,
+    "qual_top_docs": 10,
+    "qual_relevant_docs": 10,
+    "doc_preview_chars": 400,
+    "ignore_self_retrieval": false,
+    "recompute_from_run": false,
+    "compress_run": false,
+    "use_gpu_search": true,
+    "model_metadata": {},
+    "batch_size": 128,
+    "query_batch_size": 64,
+    "search_query_batch": 32,
+    "corpus_chunk_size": 2048,
+    "max_query_len": 32,
+    "max_doc_len": 512,
+    "query_attend_to_mask_tokens": false,
+    "fp16": true,
+    "attn_implementation": "sdpa",
+    "total_documentos": 3633,
+    "total_queries": 323
+  },
+  "metricas": {
+    "ndcg": {
+      "@1": {
+        "media": 0.475232,
+        "desvio_padrao": 0.493126,
+        "ic95_inferior": 0.422601,
+        "ic95_superior": 0.529412
+      },
+      "@5": {
+        "media": 0.387804,
+        "desvio_padrao": 0.350672,
+        "ic95_inferior": 0.350272,
+        "ic95_superior": 0.426286
+      },
+      "@10": {
+        "media": 0.35041,
+        "desvio_padrao": 0.319452,
+        "ic95_inferior": 0.316434,
+        "ic95_superior": 0.386154
+      },
+      "@20": {
+        "media": 0.320214,
+        "desvio_padrao": 0.292623,
+        "ic95_inferior": 0.288932,
+        "ic95_superior": 0.353148
+      },
+      "@50": {
+        "media": 0.30415,
+        "desvio_padrao": 0.27231,
+        "ic95_inferior": 0.274919,
+        "ic95_superior": 0.334502
+      },
+      "@100": {
+        "media": 0.306655,
+        "desvio_padrao": 0.263278,
+        "ic95_inferior": 0.278631,
+        "ic95_superior": 0.335915
+      }
+    },
+    "map": {
+      "@1": {
+        "media": 0.061863,
+        "desvio_padrao": 0.159977,
+        "ic95_inferior": 0.045863,
+        "ic95_superior": 0.080272
+      },
+      "@5": {
+        "media": 0.115685,
+        "desvio_padrao": 0.218906,
+        "ic95_inferior": 0.092686,
+        "ic95_superior": 0.140169
+      },
+      "@10": {
+        "media": 0.133374,
+        "desvio_padrao": 0.226342,
+        "ic95_inferior": 0.109589,
+        "ic95_superior": 0.158735
+      },
+      "@20": {
+        "media": 0.144852,
+        "desvio_padrao": 0.232225,
+        "ic95_inferior": 0.120639,
+        "ic95_superior": 0.170828
+      },
+      "@50": {
+        "media": 0.155392,
+        "desvio_padrao": 0.23252,
+        "ic95_inferior": 0.130833,
+        "ic95_superior": 0.181542
+      },
+      "@100": {
+        "media": 0.161256,
+        "desvio_padrao": 0.23255,
+        "ic95_inferior": 0.136566,
+        "ic95_superior": 0.187531
+      }
+    },
+    "mrr": {
+      "@1": {
+        "media": 0.489164,
+        "desvio_padrao": 0.500658,
+        "ic95_inferior": 0.436533,
+        "ic95_superior": 0.544892
+      },
+      "@5": {
+        "media": 0.565531,
+        "desvio_padrao": 0.452427,
+        "ic95_inferior": 0.516614,
+        "ic95_superior": 0.614087
+      },
+      "@10": {
+        "media": 0.5724,
+        "desvio_padrao": 0.444718,
+        "ic95_inferior": 0.524679,
+        "ic95_superior": 0.62039
+      },
+      "@20": {
+        "media": 0.575416,
+        "desvio_padrao": 0.441047,
+        "ic95_inferior": 0.527783,
+        "ic95_superior": 0.623052
+      },
+      "@50": {
+        "media": 0.57695,
+        "desvio_padrao": 0.439094,
+        "ic95_inferior": 0.529606,
+        "ic95_superior": 0.624364
+      },
+      "@100": {
+        "media": 0.57709,
+        "desvio_padrao": 0.438911,
+        "ic95_inferior": 0.52972,
+        "ic95_superior": 0.624532
+      }
+    },
+    "precisao": {
+      "@1": {
+        "media": 0.489164,
+        "desvio_padrao": 0.500658,
+        "ic95_inferior": 0.436533,
+        "ic95_superior": 0.544892
+      },
+      "@5": {
+        "media": 0.328173,
+        "desvio_padrao": 0.321553,
+        "ic95_inferior": 0.293498,
+        "ic95_superior": 0.364087
+      },
+      "@10": {
+        "media": 0.250774,
+        "desvio_padrao": 0.275767,
+        "ic95_inferior": 0.221362,
+        "ic95_superior": 0.281734
+      },
+      "@20": {
+        "media": 0.177709,
+        "desvio_padrao": 0.217192,
+        "ic95_inferior": 0.154799,
+        "ic95_superior": 0.202477
+      },
+      "@50": {
+        "media": 0.111517,
+        "desvio_padrao": 0.155683,
+        "ic95_inferior": 0.095108,
+        "ic95_superior": 0.129536
+      },
+      "@100": {
+        "media": 0.074489,
+        "desvio_padrao": 0.112603,
+        "ic95_inferior": 0.062663,
+        "ic95_superior": 0.087399
+      }
+    },
+    "recall": {
+      "@1": {
+        "media": 0.061863,
+        "desvio_padrao": 0.159977,
+        "ic95_inferior": 0.045863,
+        "ic95_superior": 0.080272
+      },
+      "@5": {
+        "media": 0.129592,
+        "desvio_padrao": 0.222982,
+        "ic95_inferior": 0.106181,
+        "ic95_superior": 0.154699
+      },
+      "@10": {
+        "media": 0.164352,
+        "desvio_padrao": 0.241671,
+        "ic95_inferior": 0.139004,
+        "ic95_superior": 0.191592
+      },
+      "@20": {
+        "media": 0.196205,
+        "desvio_padrao": 0.257843,
+        "ic95_inferior": 0.168967,
+        "ic95_superior": 0.224649
+      },
+      "@50": {
+        "media": 0.246,
+        "desvio_padrao": 0.269092,
+        "ic95_inferior": 0.21712,
+        "ic95_superior": 0.275368
+      },
+      "@100": {
+        "media": 0.285582,
+        "desvio_padrao": 0.277384,
+        "ic95_inferior": 0.255788,
+        "ic95_superior": 0.31583
+      }
+    }
+  },
+  "curva_precisao_recall": {
+    "colunas": [
+      "k",
+      "precisao",
+      "recall"
+    ],
+    "pontos": [
+      [1, 0.489164, 0.061863],
+      [2, 0.450464, 0.097739],
+      [3, 0.384933, 0.109785],
+      [4, 0.351393, 0.119178],
+      [5, 0.328173, 0.129592],
+      [6, 0.30805, 0.138763],
+      [7, 0.287041, 0.148917],
+      [8, 0.272833, 0.154936],
+      [9, 0.260062, 0.159307],
+      [10, 0.250774, 0.164352],
+      [11, 0.239234, 0.167194],
+      [12, 0.230134, 0.17192],
+      [13, 0.221958, 0.174846],
+      [14, 0.212738, 0.176773],
+      [15, 0.20516, 0.178989],
+      [16, 0.198529, 0.181678],
+      [17, 0.193954, 0.184435],
+      [18, 0.189026, 0.188621],
+      [19, 0.182988, 0.19095],
+      [20, 0.177709, 0.196205],
+      [21, 0.172785, 0.197939],
+      [22, 0.169294, 0.19955],
+      [23, 0.165837, 0.201454],
+      [24, 0.162281, 0.202798],
+      [25, 0.159009, 0.204448],
+      [26, 0.15599, 0.206107],
+      [27, 0.153079, 0.210951],
+      [28, 0.150597, 0.213632],
+      [29, 0.147539, 0.214586],
+      [30, 0.144582, 0.215762],
+      [31, 0.141916, 0.216903],
+      [32, 0.14019, 0.218577],
+      [33, 0.138475, 0.220416],
+      [34, 0.135859, 0.221903],
+      [35, 0.134365, 0.223432],
+      [36, 0.132353, 0.224347],
+      [37, 0.130868, 0.227139],
+      [38, 0.129053, 0.228542],
+      [39, 0.127014, 0.23041],
+      [40, 0.125697, 0.233643],
+      [41, 0.124141, 0.235152],
+      [42, 0.122291, 0.235981],
+      [43, 0.121103, 0.237694],
+      [44, 0.119406, 0.239753],
+      [45, 0.117922, 0.241149],
+      [46, 0.11657, 0.241963],
+      [47, 0.115276, 0.243037],
+      [48, 0.114293, 0.244399],
+      [49, 0.113098, 0.245599],
+      [50, 0.111517, 0.246],
+      [51, 0.110241, 0.24676],
+      [52, 0.109193, 0.247818],
+      [53, 0.10795, 0.248453],
+      [54, 0.106524, 0.248709],
+      [55, 0.105432, 0.249334],
+      [56, 0.10471, 0.250428],
+      [57, 0.10396, 0.251822],
+      [58, 0.103021, 0.252748],
+      [59, 0.10201, 0.253572],
+      [60, 0.101032, 0.254415],
+      [61, 0.100137, 0.256693],
+      [62, 0.099171, 0.257635],
+      [63, 0.098138, 0.25801],
+      [64, 0.097281, 0.258574],
+      [65, 0.096261, 0.258835],
+      [66, 0.095553, 0.260574],
+      [67, 0.094589, 0.260999],
+      [68, 0.093744, 0.262294],
+      [69, 0.093059, 0.263265],
+      [70, 0.092172, 0.263866],
+      [71, 0.091484, 0.264697],
+      [72, 0.090686, 0.266755],
+      [73, 0.09008, 0.26766],
+      [74, 0.089532, 0.26874],
+      [75, 0.088751, 0.269191],
+      [76, 0.088032, 0.270358],
+      [77, 0.08725, 0.27141],
+      [78, 0.086727, 0.27217],
+      [79, 0.086139, 0.272689],
+      [80, 0.085294, 0.272867],
+      [81, 0.084662, 0.273431],
+      [82, 0.08412, 0.274134],
+      [83, 0.083554, 0.275742],
+      [84, 0.083038, 0.276646],
+      [85, 0.082389, 0.27693],
+      [86, 0.081971, 0.277632],
+      [87, 0.081314, 0.278098],
+      [88, 0.080706, 0.278569],
+      [89, 0.080252, 0.279201],
+      [90, 0.07967, 0.279661],
+      [91, 0.079066, 0.279979],
+      [92, 0.078443, 0.280336],
+      [93, 0.078098, 0.281567],
+      [94, 0.077432, 0.281611],
+      [95, 0.076911, 0.28241],
+      [96, 0.076367, 0.282985],
+      [97, 0.075963, 0.284516],
+      [98, 0.075472, 0.284852],
+      [99, 0.075054, 0.285429],
+      [100, 0.074489, 0.285582]
+    ]
+  },
+  "recursos": {
+    "tempo_total": "14 segundos",
+    "tempo_total_segundos": 13.841674,
+    "memoria_gpu_pico_mb": 2467.210449,
+    "memoria_gpu_reservada_pico_mb": 2684.0,
+    "memoria_ram_pico_mb": 1694.460938,
+    "memoria_ram_rss_pico_mb": 1709.710938,
+    "memoria_ram_base_mb": 562.777344,
+    "tamanho_indice_mb": 262.802734
+  },
+  "comparacao_literatura": {
+    "fonte": "ColBERTv2 (Santhanam et al., 2022), Tabela 5a",
+    "observacao": "Protocolo do artigo: doc_maxlen=300 e query_maxlen=32 (300 no ArguAna); compare com os max_len usados aqui.",
+    "ndcg_cut_10_publicado": 0.338,
+    "ndcg_cut_10_obtido": 0.35041,
+    "diferenca_obtido_menos_publicado": 0.01241,
+    "ic95_obtido": [0.316434, 0.386154],
+    "publicado_dentro_do_ic95": true
+  },
+  "convencoes": {
+    "desvio_padrao": "amostral (ddof=1)"
+  },
+  "execucao": {
+    "ambiente": {
+      "python": "3.12.10",
+      "sistema": "Windows-11-10.0.26300-SP0",
+      "cpu": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+      "nucleos_cpu": 12,
+      "ram_total_mb": 32657.007812,
+      "gpu": "AMD Radeon RX 9070",
+      "gpu_memoria_total_mb": 16304.0,
+      "backend_gpu": "ROCm/HIP",
+      "cuda": null,
+      "hip": "7.2.53211-158bd99533",
+      "pacotes": {
+        "torch": "2.9.1+rocm7.2.1",
+        "transformers": "5.22.1",
+        "sentence-transformers": "6.2.0",
+        "beir": "2.2.0",
+        "pytrec-eval": null,
+        "scikit-learn": "1.9.1",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "nltk": "3.10.4",
+        "huggingface-hub": "2.4.0",
+        "psutil": "7.2.2"
+      }
+    },
+    "arquivo_run": "resultados\\colbert_nfcorpus\\Run ColBERT - nfcorpus.txt"
+  }
+}

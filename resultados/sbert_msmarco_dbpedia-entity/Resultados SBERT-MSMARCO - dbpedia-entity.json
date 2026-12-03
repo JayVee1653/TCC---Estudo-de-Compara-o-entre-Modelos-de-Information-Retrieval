@@ -1,0 +1,384 @@
+{
+  "configuracao": {
+    "dataset": "dbpedia-entity",
+    "model_name": "sentence-transformers/msmarco-bert-base-dot-v5",
+    "model_label": "sbert_msmarco",
+    "model_title": "SBERT-MSMARCO",
+    "top_k": 100,
+    "k_metrics": [1, 5, 10, 20, 50, 100],
+    "paired_metrics": [
+      "ndcg_cut_10",
+      "recall_10",
+      "recall_100",
+      "mrr_10",
+      "map_cut_10"
+    ],
+    "seed": 42,
+    "bootstrap_resamples": 10000,
+    "permutation_resamples": 10000,
+    "primary_metric": "ndcg_cut_10",
+    "qual_sample_count": 30,
+    "qual_top_docs": 10,
+    "qual_relevant_docs": 10,
+    "doc_preview_chars": 400,
+    "ignore_self_retrieval": false,
+    "recompute_from_run": false,
+    "compress_run": false,
+    "use_gpu_search": true,
+    "model_metadata": {},
+    "similarity": "dot",
+    "batch_size": 128,
+    "search_query_batch": 128,
+    "corpus_chunk_size": 250000,
+    "max_doc_len": 512,
+    "max_query_len": 32,
+    "normalize_embeddings": false,
+    "fp16": true,
+    "attn_implementation": "sdpa",
+    "total_documentos": 4635922,
+    "total_queries": 400
+  },
+  "metricas": {
+    "ndcg": {
+      "@1": {
+        "media": 0.5025,
+        "desvio_padrao": 0.447767,
+        "ic95_inferior": 0.45875,
+        "ic95_superior": 0.54625
+      },
+      "@5": {
+        "media": 0.396526,
+        "desvio_padrao": 0.292372,
+        "ic95_inferior": 0.368446,
+        "ic95_superior": 0.424785
+      },
+      "@10": {
+        "media": 0.384286,
+        "desvio_padrao": 0.276063,
+        "ic95_inferior": 0.357579,
+        "ic95_superior": 0.411722
+      },
+      "@20": {
+        "media": 0.375856,
+        "desvio_padrao": 0.264757,
+        "ic95_inferior": 0.350118,
+        "ic95_superior": 0.402082
+      },
+      "@50": {
+        "media": 0.386751,
+        "desvio_padrao": 0.263515,
+        "ic95_inferior": 0.360934,
+        "ic95_superior": 0.413174
+      },
+      "@100": {
+        "media": 0.413969,
+        "desvio_padrao": 0.268537,
+        "ic95_inferior": 0.387587,
+        "ic95_superior": 0.441298
+      }
+    },
+    "map": {
+      "@1": {
+        "media": 0.077178,
+        "desvio_padrao": 0.156761,
+        "ic95_inferior": 0.062375,
+        "ic95_superior": 0.093114
+      },
+      "@5": {
+        "media": 0.142236,
+        "desvio_padrao": 0.200761,
+        "ic95_inferior": 0.123314,
+        "ic95_superior": 0.162752
+      },
+      "@10": {
+        "media": 0.175156,
+        "desvio_padrao": 0.212192,
+        "ic95_inferior": 0.154699,
+        "ic95_superior": 0.196759
+      },
+      "@20": {
+        "media": 0.204059,
+        "desvio_padrao": 0.224225,
+        "ic95_inferior": 0.182295,
+        "ic95_superior": 0.226798
+      },
+      "@50": {
+        "media": 0.231529,
+        "desvio_padrao": 0.237891,
+        "ic95_inferior": 0.208267,
+        "ic95_superior": 0.255542
+      },
+      "@100": {
+        "media": 0.245096,
+        "desvio_padrao": 0.242414,
+        "ic95_inferior": 0.221082,
+        "ic95_superior": 0.269542
+      }
+    },
+    "mrr": {
+      "@1": {
+        "media": 0.6025,
+        "desvio_padrao": 0.489994,
+        "ic95_inferior": 0.555,
+        "ic95_superior": 0.65
+      },
+      "@5": {
+        "media": 0.682167,
+        "desvio_padrao": 0.413146,
+        "ic95_inferior": 0.642125,
+        "ic95_superior": 0.722376
+      },
+      "@10": {
+        "media": 0.689005,
+        "desvio_padrao": 0.402758,
+        "ic95_inferior": 0.650074,
+        "ic95_superior": 0.728396
+      },
+      "@20": {
+        "media": 0.692081,
+        "desvio_padrao": 0.397727,
+        "ic95_inferior": 0.653544,
+        "ic95_superior": 0.731067
+      },
+      "@50": {
+        "media": 0.692922,
+        "desvio_padrao": 0.396291,
+        "ic95_inferior": 0.654523,
+        "ic95_superior": 0.731777
+      },
+      "@100": {
+        "media": 0.693145,
+        "desvio_padrao": 0.395902,
+        "ic95_inferior": 0.654787,
+        "ic95_superior": 0.731913
+      }
+    },
+    "precisao": {
+      "@1": {
+        "media": 0.6025,
+        "desvio_padrao": 0.489994,
+        "ic95_inferior": 0.555,
+        "ic95_superior": 0.65
+      },
+      "@5": {
+        "media": 0.392,
+        "desvio_padrao": 0.300603,
+        "ic95_inferior": 0.363488,
+        "ic95_superior": 0.4215
+      },
+      "@10": {
+        "media": 0.316,
+        "desvio_padrao": 0.264042,
+        "ic95_inferior": 0.291,
+        "ic95_superior": 0.34225
+      },
+      "@20": {
+        "media": 0.23675,
+        "desvio_padrao": 0.218303,
+        "ic95_inferior": 0.216122,
+        "ic95_superior": 0.258503
+      },
+      "@50": {
+        "media": 0.14395,
+        "desvio_padrao": 0.146133,
+        "ic95_inferior": 0.13005,
+        "ic95_superior": 0.15875
+      },
+      "@100": {
+        "media": 0.094975,
+        "desvio_padrao": 0.100757,
+        "ic95_inferior": 0.0854,
+        "ic95_superior": 0.1051
+      }
+    },
+    "recall": {
+      "@1": {
+        "media": 0.077178,
+        "desvio_padrao": 0.156761,
+        "ic95_inferior": 0.062375,
+        "ic95_superior": 0.093114
+      },
+      "@5": {
+        "media": 0.167056,
+        "desvio_padrao": 0.216708,
+        "ic95_inferior": 0.146603,
+        "ic95_superior": 0.189162
+      },
+      "@10": {
+        "media": 0.232542,
+        "desvio_padrao": 0.248533,
+        "ic95_inferior": 0.208971,
+        "ic95_superior": 0.257747
+      },
+      "@20": {
+        "media": 0.299217,
+        "desvio_padrao": 0.266317,
+        "ic95_inferior": 0.273357,
+        "ic95_superior": 0.325971
+      },
+      "@50": {
+        "media": 0.389958,
+        "desvio_padrao": 0.284586,
+        "ic95_inferior": 0.361797,
+        "ic95_superior": 0.418477
+      },
+      "@100": {
+        "media": 0.465715,
+        "desvio_padrao": 0.298319,
+        "ic95_inferior": 0.435912,
+        "ic95_superior": 0.495965
+      }
+    }
+  },
+  "curva_precisao_recall": {
+    "colunas": [
+      "k",
+      "precisao",
+      "recall"
+    ],
+    "pontos": [
+      [1, 0.6025, 0.077178],
+      [2, 0.4975, 0.109241],
+      [3, 0.455833, 0.134957],
+      [4, 0.418125, 0.150089],
+      [5, 0.392, 0.167056],
+      [6, 0.369583, 0.18644],
+      [7, 0.351786, 0.201833],
+      [8, 0.335313, 0.212651],
+      [9, 0.326667, 0.224111],
+      [10, 0.316, 0.232542],
+      [11, 0.305, 0.24025],
+      [12, 0.295417, 0.251692],
+      [13, 0.284808, 0.257518],
+      [14, 0.275893, 0.265532],
+      [15, 0.2665, 0.271375],
+      [16, 0.26, 0.276302],
+      [17, 0.254853, 0.283447],
+      [18, 0.249444, 0.289291],
+      [19, 0.243421, 0.293989],
+      [20, 0.23675, 0.299217],
+      [21, 0.23, 0.302976],
+      [22, 0.224205, 0.307002],
+      [23, 0.218913, 0.310269],
+      [24, 0.213958, 0.314547],
+      [25, 0.2102, 0.318382],
+      [26, 0.206923, 0.322964],
+      [27, 0.203333, 0.327829],
+      [28, 0.199643, 0.330945],
+      [29, 0.195948, 0.335274],
+      [30, 0.193, 0.338894],
+      [31, 0.18879, 0.340353],
+      [32, 0.185859, 0.343288],
+      [33, 0.182955, 0.346164],
+      [34, 0.179853, 0.35095],
+      [35, 0.176857, 0.353554],
+      [36, 0.173889, 0.355352],
+      [37, 0.170811, 0.357173],
+      [38, 0.168224, 0.360032],
+      [39, 0.166218, 0.3632],
+      [40, 0.163937, 0.367359],
+      [41, 0.161524, 0.368925],
+      [42, 0.159583, 0.372689],
+      [43, 0.156977, 0.373807],
+      [44, 0.155057, 0.377066],
+      [45, 0.153056, 0.379262],
+      [46, 0.151033, 0.380886],
+      [47, 0.149255, 0.383167],
+      [48, 0.147969, 0.386813],
+      [49, 0.145663, 0.388427],
+      [50, 0.14395, 0.389958],
+      [51, 0.142745, 0.393329],
+      [52, 0.141394, 0.395961],
+      [53, 0.140047, 0.397543],
+      [54, 0.138657, 0.399163],
+      [55, 0.137182, 0.401234],
+      [56, 0.135982, 0.403213],
+      [57, 0.134649, 0.405938],
+      [58, 0.133233, 0.407234],
+      [59, 0.13178, 0.408875],
+      [60, 0.130417, 0.410132],
+      [61, 0.129385, 0.411747],
+      [62, 0.127903, 0.413476],
+      [63, 0.126667, 0.415053],
+      [64, 0.125469, 0.416417],
+      [65, 0.124538, 0.419117],
+      [66, 0.123333, 0.419982],
+      [67, 0.122239, 0.421268],
+      [68, 0.121103, 0.422564],
+      [69, 0.119928, 0.423478],
+      [70, 0.118786, 0.425033],
+      [71, 0.117746, 0.426217],
+      [72, 0.116667, 0.427056],
+      [73, 0.115616, 0.428221],
+      [74, 0.114561, 0.430003],
+      [75, 0.113733, 0.432416],
+      [76, 0.112763, 0.433656],
+      [77, 0.111753, 0.434804],
+      [78, 0.110929, 0.438554],
+      [79, 0.110063, 0.441078],
+      [80, 0.109062, 0.442064],
+      [81, 0.10821, 0.44289],
+      [82, 0.107561, 0.444762],
+      [83, 0.106627, 0.445971],
+      [84, 0.106071, 0.447664],
+      [85, 0.105353, 0.449937],
+      [86, 0.104651, 0.451328],
+      [87, 0.103994, 0.452628],
+      [88, 0.103267, 0.453873],
+      [89, 0.102612, 0.455184],
+      [90, 0.101944, 0.45636],
+      [91, 0.101209, 0.457503],
+      [92, 0.100543, 0.45871],
+      [93, 0.099785, 0.459419],
+      [94, 0.099043, 0.460275],
+      [95, 0.098237, 0.461],
+      [96, 0.097474, 0.461777],
+      [97, 0.096933, 0.462962],
+      [98, 0.096352, 0.463946],
+      [99, 0.095581, 0.464516],
+      [100, 0.094975, 0.465715]
+    ]
+  },
+  "recursos": {
+    "tempo_total": "1 hora, 1 minuto e 23 segundos",
+    "tempo_total_segundos": 3683.277219,
+    "memoria_gpu_pico_mb": 2147.88916,
+    "memoria_gpu_reservada_pico_mb": 3322.0,
+    "memoria_ram_pico_mb": 20177.976562,
+    "memoria_ram_rss_pico_mb": 17653.226562,
+    "memoria_ram_base_mb": 4267.214844,
+    "tamanho_indice_mb": 6790.901367
+  },
+  "comparacao_literatura": null,
+  "convencoes": {
+    "desvio_padrao": "amostral (ddof=1)"
+  },
+  "execucao": {
+    "ambiente": {
+      "python": "3.12.10",
+      "sistema": "Windows-11-10.0.26300-SP0",
+      "cpu": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+      "nucleos_cpu": 12,
+      "ram_total_mb": 32657.007812,
+      "gpu": "AMD Radeon RX 9070",
+      "gpu_memoria_total_mb": 16304.0,
+      "backend_gpu": "ROCm/HIP",
+      "cuda": null,
+      "hip": "7.2.53211-158bd99533",
+      "pacotes": {
+        "torch": "2.9.1+rocm7.2.1",
+        "transformers": "5.22.1",
+        "sentence-transformers": "6.2.0",
+        "beir": "2.2.0",
+        "pytrec-eval": null,
+        "scikit-learn": "1.9.1",
+        "numpy": "2.5.4",
+        "scipy": "1.18.1",
+        "nltk": "3.10.4",
+        "huggingface-hub": "2.4.0",
+        "psutil": "7.2.2"
+      }
+    },
+    "arquivo_run": "resultados\\sbert_msmarco_dbpedia-entity\\Run SBERT-MSMARCO - dbpedia-entity.txt"
+  }
+}
